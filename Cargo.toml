@@ -1,0 +1,6 @@
+[workspace]
+
+members = [
+    "crates/panyo",
+    "crates/panyo-grammar"
+]
